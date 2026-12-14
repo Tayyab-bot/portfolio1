@@ -1,0 +1,50 @@
+# Tayyab Ahmed — Graphic Designer in Lahore, Pakistan
+
+> Tayyab Ahmed is a graphic designer based in Lahore, Pakistan, specialising in brand identity, Amazon A+ content and social media design for UK and international e-commerce brands. He has 2+ years of experience (since February 2024) and currently works as a Graphic Designer at TriVA Global, a UK-based company. He works remotely and is available for new freelance projects.
+
+This is a single-page portfolio. All sections live on the homepage and are reachable by the anchor links below. Page content is also available as structured JSON in content.json.
+
+## Key facts
+
+- Name: Tayyab Ahmed
+- Role: Graphic Designer — brand identity, Amazon A+ / EBC content, social media, email and website UI design
+- Location: Lahore, Punjab, Pakistan
+- Clients: UK and international e-commerce brands, worked with remotely
+- Current position: Graphic Designer at TriVA Global (Jan 2025 – present); previously Junior Graphic Designer at TriVA Global (Jul–Dec 2024) and Graphic Design Intern at U Graphics (Feb–Jul 2024)
+- Main tools: Adobe Illustrator, Photoshop, InDesign, Figma, Canva, Midjourney, Leonardo AI
+- Languages: English (fluent), Urdu (native)
+- Email: visualsbytayyab@gmail.com
+- WhatsApp: +92 308 8286381
+
+## Portfolio
+
+- [Homepage](https://yourdomain.com/): overview, intro and contact options
+- [About](https://yourdomain.com/#about): background, experience and approach
+- [Selected work](https://yourdomain.com/#work): brand identities (Mr Chips, EraSpin, Rawayat, Frappé Froth, Rewind, Birx, Ecopure, Game Over, Grey-Haze, Subway redesign concept), logo design, social media design, Amazon A+ content, email campaigns and seasonal homepage designs for UK e-commerce stores
+- [Services](https://yourdomain.com/#services): what each service includes
+- [CV](https://yourdomain.com/#cv): experience, qualifications, skills, tools and languages
+- [FAQ](https://yourdomain.com/#faq): common questions about services, timelines, files and AI use
+- [Contact](https://yourdomain.com/#contact): email and WhatsApp
+
+## Services
+
+- Brand identity design: logo suite, colour palette, typography, patterns, brand guidelines document, files for print, web and social
+- Amazon A+ content design: A+ and Premium A+ (EBC) modules, listing images and infographics sized to Amazon specifications
+- Social media design: post and story templates, campaign and ad creatives, editable files
+- Email design: promotional and seasonal e-commerce email templates, mobile-friendly
+- Website UI and print design: seasonal homepage and banner visuals, flyers, brochures, posters, pitch decks and company profiles
+
+## Working details
+
+- Deliverables: organised source files (AI, PSD or Figma) plus PNG, JPG, PDF and SVG exports
+- Timelines: social posts usually take a few days; a full brand identity takes longer depending on scope; the timeline is confirmed before work starts
+- AI use: Midjourney and Leonardo AI for early concepts; every final asset is designed and finished by hand in Adobe and Figma
+
+## Elsewhere
+
+- [Behance](https://www.behance.net/visualsbytayyab): full project case studies
+- [LinkedIn](https://www.linkedin.com/in/visuals-by-tayyab/): professional profile
+
+## Optional
+
+- [content.json](https://yourdomain.com/content.json): all portfolio content as structured data

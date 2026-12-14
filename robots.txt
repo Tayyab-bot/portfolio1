@@ -1,0 +1,45 @@
+# robots.txt for Tayyab Ahmed — Graphic Designer, Lahore
+# Replace yourdomain.com with your real domain before uploading.
+
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+# AI and answer-engine crawlers are welcome (helps the portfolio show up in AI answers)
+User-agent: GPTBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin.html
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://yourdomain.com/sitemap.xml
